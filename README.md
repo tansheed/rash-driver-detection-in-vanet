@@ -1,3 +1,3 @@
-the file name has the description IG. msg me if anything needed.
-Run the generate_synthetic_data.py to get the dataset. It should do the job
-then run the models
+This is just a test code to see if the model is running or not.
+Since the actual setup of the project is complex I am taking time to fully test the model(Full scale evaluation and testing is not yet done).
+please wait till the whole model evaluation metrics are published.
